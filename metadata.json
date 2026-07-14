@@ -1,0 +1,6 @@
+{
+  "name": "Disney In Concert Survey",
+  "description": "A visually immersive survey for Disney In Concert attendees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
